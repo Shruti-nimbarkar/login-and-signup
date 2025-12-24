@@ -1,0 +1,259 @@
+\<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>240KW — Sign up</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+  body {
+    background: radial-gradient(
+        1200px 800px at 100% 0%,
+        #1a2260 0%,
+        transparent 60%
+      ),
+      #0b1020;
+    color: #e8ecf3;
+  }
+
+  /* Navbar */
+  .navbar {
+    background: rgba(0, 0, 0, 0.4);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .nav-link,
+  .navbar-brand {
+    color: #e8ecf3 !important;
+  }
+
+  /* Card */
+  .card {
+    background: #121737;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+  }
+
+  /* Headings */
+  h1, h2, h3, h4, h5 {
+    color: #ffffff;
+  }
+
+  /* Labels */
+  .form-label {
+    color: #ffffff;
+    font-weight: 500;
+  }
+
+  /* Inputs */
+  .form-control {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+  }
+
+  .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .form-control:focus {
+    border-color: #6ea8fe;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+    color: #ffffff;
+  }
+
+  /* Section titles */
+  .section-title {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #ffffff;
+  }
+
+  /* Muted text */
+  .text-muted {
+    color: #a7b0c3 !important;
+  }
+</style>
+
+</head>
+
+<body>
+
+<!-- 🔷 NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">240KW</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <!-- LEFT MENU -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+
+      <!-- RIGHT MENU -->
+      <div class="d-flex gap-2">
+        <a class="btn btn-outline-light btn-sm" href="abc2.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="abc.html">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<!-- 🔷 MAIN -->
+<main class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8 col-md-10">
+
+      <div class="card shadow-lg p-4">
+        <h3 class="mb-1">Sign up</h3>
+        <p class="text-muted mb-4">
+          Create your 240KW account to get started
+        </p>
+
+        <div id="alert_cdn240" class="alert d-none"></div>
+
+        <form id="form_cdn240" onsubmit="return false;">
+          <div class="row g-3">
+
+            <div class="col-md-6">
+              <label class="form-label">First Name *</label>
+              <input id="fn_cdn240" class="form-control"
+                     minlength="2" maxlength="30" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Last Name *</label>
+              <input id="ln_cdn240" class="form-control"
+                     minlength="2" maxlength="30" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Company Name *</label>
+              <input id="co_cdn240" class="form-control"
+                     maxlength="50" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Email Address *</label>
+              <input id="em_cdn240" type="email" class="form-control"
+                     maxlength="50" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Mobile Number *</label>
+              <input id="mb_cdn240" class="form-control"
+                     pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Password *</label>
+              <input id="pw_cdn240" type="password" class="form-control"
+                     minlength="8" maxlength="20" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Confirm Password *</label>
+              <input id="cf_cdn240" type="password" class="form-control"
+                     minlength="8" maxlength="20" required>
+            </div>
+          </div>
+
+          <div class="form-check mt-3">
+            <input id="terms_cdn240" type="checkbox" class="form-check-input">
+            <label class="form-check-label">
+              Agree to Terms & Privacy Policy
+            </label>
+          </div>
+
+          <div class="form-check mt-2">
+            <input id="bot_cdn240" type="checkbox" class="form-check-input">
+            <label class="form-check-label">
+              I’m not a robot
+            </label>
+          </div>
+
+          <button class="btn btn-primary w-100 mt-4">
+            Sign up
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- 🔷 FOOTER -->
+<footer class="text-center text-muted py-3">
+  Help • Privacy • Terms
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const alertBox = document.getElementById("alert_cdn240");
+
+  form_cdn240.addEventListener("submit", async () => {
+
+    if (pw_cdn240.value !== cf_cdn240.value) {
+      return show("Passwords do not match", "danger");
+    }
+
+    if (!/^\d{10}$/.test(mb_cdn240.value)) {
+      return show("Mobile number must be 10 digits", "danger");
+    }
+
+    if (!terms_cdn240.checked || !bot_cdn240.checked) {
+      return show("Please accept terms and verify captcha", "danger");
+    }
+
+    show("Creating account...", "info");
+
+    try {
+      const res = await fetch("http://127.0.0.1:8000/api/signup", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          first_name: fn_cdn240.value.trim(),
+          last_name: ln_cdn240.value.trim(),
+          company_name: co_cdn240.value.trim(),
+          email_address: em_cdn240.value.trim(),
+          mobile_number: mb_cdn240.value.trim(),
+          password_main: pw_cdn240.value
+        })
+      });
+
+      const result = await res.json();
+
+      if (!res.ok) return show(result.detail, "danger");
+
+      show("Signup successful! Redirecting...", "success");
+      setTimeout(() => location.href = "login.html", 1500);
+
+    } catch {
+      show("Server error. Please try again.", "danger");
+    }
+  });
+
+  function show(msg, type) {
+    alertBox.className = `alert alert-${type}`;
+    alertBox.innerText = msg;
+  }
+});
+</script>
+
+</body>
+</html>
